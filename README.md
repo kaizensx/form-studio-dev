@@ -8,4 +8,5 @@ each download against.
 Dev builds are for trying what is being worked on. They are disposable: only the newest 10 are kept here. For
 everyday use, take a stable release from the [main repository](https://github.com/kaizensx/form-studio/releases).
 
-Issues and discussions belong in the main repository. Form Studio's licence and third-party notices are there too.
+Issues and discussions belong in the main repository. Form Studio is AGPL-3.0-or-later with a design exception
+(what you design with it is yours); its licence and third-party notices are there too.
